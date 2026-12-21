@@ -2,7 +2,7 @@ Rython - Freeware License
 
 Copyright (c) 2026 Hamid Badi. All rights reserved.
 
-Rython, the Python workshop for Autodesk Revit, is free software in the sense of
+Rython, the Python environment for Autodesk Revit, is free software in the sense of
 "free of charge": it is not open source, and its source code is not published.
 In this license, "the Software" means the Rython add-in, its installers
 (.exe, .msi, .zip) and its documentation.
