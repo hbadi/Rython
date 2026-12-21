@@ -1,6 +1,6 @@
 # Rython
 
-The Python workshop for Autodesk® Revit®.
+The Python environment for Autodesk® Revit®.
 
 Rython runs CPython inside Revit 2025, 2026 and 2027: a console, an editor,
 Jupyter notebooks, and a Manager for your own apps and ribbon plugins.
