@@ -1,0 +1,55 @@
+Rython - Freeware License
+
+Copyright (c) 2026 Hamid Badi. All rights reserved.
+
+Rython, the Python workshop for Autodesk Revit, is free software in the sense of
+"free of charge": it is not open source, and its source code is not published.
+In this license, "the Software" means the Rython add-in, its installers
+(.exe, .msi, .zip) and its documentation.
+
+1. Grant
+   You may download, install and use the Software free of charge, for any
+   purpose, including commercial work, on any number of computers.
+
+2. Restrictions
+   You may not:
+   a. sell, rent, lease or sublicense the Software;
+   b. redistribute the Software, its installers or any part of them. To share
+      the Software, point to https://github.com/hbadi/Rython;
+   c. modify, decompile, disassemble or reverse engineer the Software, except
+      to the extent that applicable law expressly permits it despite this
+      restriction.
+
+3. Third-party components
+   The Software includes third-party components, each under its own license.
+   They are listed in THIRD-PARTY-NOTICES.md. Their licenses govern those
+   components, and nothing in this license limits the rights they grant you.
+   The following parts are released under the MIT License, as stated in their
+   own files: the VS Code extension "Rython Connect", and the Python packages
+   rvtkit, rython-kernel and rython-mcp.
+
+4. Ownership
+   The Software is licensed, not sold. The author keeps all rights that this
+   license does not expressly grant.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. You use the Software,
+   and the scripts you run with it, at your own risk: keep backups of your
+   Revit models.
+
+6. Limitation of liability
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE, INCLUDING ANY LOSS OR CORRUPTION OF DATA OR
+   MODELS.
+
+7. Termination
+   This license ends automatically if you break any of its terms. You must
+   then stop using the Software and delete every copy of it.
+
+8. Trademarks
+   Autodesk and Revit are registered trademarks of Autodesk, Inc. Rython is
+   not affiliated with, sponsored or endorsed by Autodesk.
